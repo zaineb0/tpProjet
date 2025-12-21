@@ -1,59 +1,60 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## 🎯 Objectifs pédagogiques
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Ce mini-projet a pour objectif de permettre à l’étudiant de :
+- Comprendre l’architecture MVC de Laravel
+- Mettre en œuvre les opérations CRUD
+- Créer et documenter une API REST
+- Manipuler une base de données MySQL
+- Structurer un projet Laravel de manière professionnelle
 
-## About Laravel
+## 🗂️ Structure du projet
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Le projet est organisé comme suit :
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- app/Models : contient le modèle Contact  
+- app/Http/Controllers : contient le contrôleur ContactController  
+- resources/views/contacts : contient les vues Blade  
+- routes/web.php : routes web de l’application  
+- routes/api.php : routes API  
+- database/migrations : structure de la base de données
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🧾 Description de la base de données
 
-## Learning Laravel
+La base de données contient une table principale :
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### Table : contacts
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Champ      | Type      | Description                       |
+|------------|-----------|-----------------------------------|
+| id         | bigint    | Identifiant du contact            |
+| name       | string    | Nom du contact                    |
+| email      | string    | Adresse email                     |
+| phone      | string    | Numéro de téléphone               |
+| category   | string    | Catégorie (ami, famille, travail) |
+| created_at | timestamp | Date de création                  |
+| updated_at | timestamp | Date de mise à jour               |
 
-## Laravel Sponsors
+## 🖥️ Interface utilisateur
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+L’interface utilisateur est développée avec Blade et Bootstrap.
+Elle permet une navigation simple entre :
+- La liste des contacts
+- L’ajout d’un contact
+- La modification d’un contact
+- La suppression d’un contact
 
-### Premium Partners
+## 🧪 Tests et vérifications
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Les fonctionnalités suivantes ont été testées :
+- Ajout d’un contact
+- Modification d’un contact
+- Suppression d’un contact
+- Affichage de la liste des contacts
 
-## Contributing
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🏁 Conclusion
 
-## Code of Conduct
+Ce projet de gestion des contacts constitue une première approche pratique du framework Laravel.
+Il permet de consolider les notions de développement web backend, de bases de données et de conception
+d’API REST dans un cadre académique.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
